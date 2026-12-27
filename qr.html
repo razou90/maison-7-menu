@@ -50,6 +50,8 @@
     #qr img, #qr canvas { width: 216px !important; height: 216px !important; }
     .hint { font-size: 14px; margin-top: 8px; }
     .url { margin-top: 10px; font-size: 12px; word-break: break-all; color: #8f8372; }
+    .credit { margin-top: 16px; font-size: 12px; color: #8f8372; }
+    .credit a { color: var(--gold); text-decoration: none; }
     .print {
       margin-top: 18px;
       border: 0;
@@ -78,6 +80,7 @@
     <p class="hint">Scannez pour consulter le menu</p>
     <p class="url" id="url"></p>
     <button class="print" type="button" onclick="window.print()">Imprimer le QR</button>
+    <p class="credit">Menu développé par <a href="https://www.sidex.mr" target="_blank" rel="noopener noreferrer">SIDEX</a></p>
   </div>
   <script src="js/qrcode.min.js"></script>
   <script>
