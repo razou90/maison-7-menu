@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Maison 7 · QR Menu</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600&family=Outfit:wght@400;500&display=swap" rel="stylesheet" />
+  <style>
+    :root { --gold: #d4af67; --bg: #0b0b0b; --text: #f6efe3; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      background: var(--bg);
+      color: var(--text);
+      font-family: Outfit, sans-serif;
+      padding: 24px;
+    }
+    .sheet {
+      width: min(420px, 100%);
+      text-align: center;
+      border: 1px solid rgba(212,175,103,.35);
+      border-radius: 24px;
+      padding: 28px 22px 24px;
+      background: linear-gradient(180deg, #16130f, #0d0c0b);
+    }
+    img.logo { width: 168px; border-radius: 14px; }
+    h1 {
+      font-family: Cinzel, serif;
+      letter-spacing: .12em;
+      color: var(--gold);
+      margin: 16px 0 4px;
+      font-size: 28px;
+    }
+    p { margin: 0; color: #cbbda6; }
+    .qr-wrap {
+      margin: 22px auto 14px;
+      width: 240px;
+      height: 240px;
+      background: #fff;
+      border-radius: 16px;
+      display: grid;
+      place-items: center;
+      padding: 12px;
+    }
+    #qr img, #qr canvas { width: 216px !important; height: 216px !important; }
+    .hint { font-size: 14px; margin-top: 8px; }
+    .url { margin-top: 10px; font-size: 12px; word-break: break-all; color: #8f8372; }
+    .print {
+      margin-top: 18px;
+      border: 0;
+      border-radius: 999px;
+      padding: 10px 18px;
+      background: linear-gradient(180deg, #e6c98a, #c49a4a);
+      color: #1a140c;
+      font: 500 14px Outfit, sans-serif;
+      cursor: pointer;
+    }
+    @media print {
+      body { background: white; }
+      .print { display: none; }
+      .sheet { border-color: #c49a4a; }
+    }
+  </style>
+</head>
+<body>
+  <div class="sheet">
+    <img class="logo" src="assets/logo/maison-7.jpg" alt="Maison 7" />
+    <h1>MAISON 7</h1>
+    <p>Restaurant &amp; Café</p>
+    <div class="qr-wrap">
+      <div id="qr"></div>
+    </div>
+    <p class="hint">Scannez pour consulter le menu</p>
+    <p class="url" id="url"></p>
+    <button class="print" type="button" onclick="window.print()">Imprimer le QR</button>
+  </div>
+  <script src="js/qrcode.min.js"></script>
+  <script>
+    const menuUrl = new URL("index.html", window.location.href).href;
+    document.getElementById("url").textContent = menuUrl;
+    new QRCode(document.getElementById("qr"), {
+      text: menuUrl,
+      width: 216,
+      height: 216,
+      colorDark: "#1a140c",
+      colorLight: "#ffffff",
+      correctLevel: QRCode.CorrectLevel.H
+    });
+  </script>
+</body>
+</html>

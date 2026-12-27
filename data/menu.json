@@ -1,0 +1,115 @@
+{
+  "restaurant": {
+    "name": "Maison 7",
+    "tagline": "Restaurant & Café",
+    "currency": "MRU"
+  },
+  "notes": {
+    "prixCorriges": [
+      "Cheeseburger: 1500 interprété comme 150 MRU",
+      "Burger crispy: 1500 interprété comme 150 MRU",
+      "Boritos: 2500 interprété comme 250 MRU"
+    ]
+  },
+  "categories": [
+    {
+      "id": "burgers",
+      "name": "Burgers",
+      "items": [
+        { "id": "cheeseburger", "name": "Cheeseburger", "desc": "Steak, cheddar fondant, salade, tomate", "price": 150, "image": "cheeseburger.png" },
+        { "id": "double-cheeseburger", "name": "Double cheeseburger", "desc": "Double steak, double cheddar", "price": 200, "image": "double-cheeseburger.png" },
+        { "id": "burger-crispy", "name": "Burger crispy", "desc": "Poulet croustillant, sauce maison", "price": 150, "image": "burger-crispy.png" },
+        { "id": "double-burger-crispy", "name": "Double burger crispy", "desc": "Double poulet croustillant, fromage", "price": 220, "image": "double-burger-crispy.png" }
+      ]
+    },
+    {
+      "id": "sandwichs",
+      "name": "Sandwichs",
+      "items": [
+        { "id": "sandwich-poulet", "name": "Sandwich poulet", "desc": "Pain baguette, poulet grillé, crudités, sauce", "price": 100, "image": "sandwich-poulet.png" },
+        { "id": "sandwich-viande", "name": "Sandwich viande", "desc": "Pain baguette, viande grillée, crudités, sauce", "price": 100, "image": "sandwich-viande.png" },
+        { "id": "baguette-viande", "name": "Baguette viande", "desc": "Baguette garnie de viande grillée", "price": 150, "image": "baguette-viande.png" },
+        { "id": "sandwich-crispy", "name": "Sandwich crispy", "desc": "Pain baguette, poulet pané croustillant", "price": 150, "image": "sandwich-crispy.png" },
+        { "id": "club-sandwich", "name": "Club sandwich", "desc": "Pain de mie, poulet, œuf, crudités", "price": 150, "image": "club-sandwich.png" }
+      ]
+    },
+    {
+      "id": "tacos",
+      "name": "Tacos",
+      "items": [
+        { "id": "tacos-poulet", "name": "Tacos poulet", "desc": "Galette, poulet, frites, sauce fromagère", "price": 150, "image": "tacos-poulet.png" },
+        { "id": "tacos-viande", "name": "Tacos viande", "desc": "Galette, viande, frites, sauce fromagère", "price": 150, "image": "tacos-viande.png" },
+        { "id": "tacos-crispy", "name": "Tacos crispy", "desc": "Poulet croustillant, frites, sauce", "price": 170, "image": "tacos-crispy.png" },
+        { "id": "tacos-xl", "name": "Tacos XL", "desc": "Format généreux, garniture au choix", "price": 230, "image": "tacos-xl.png" },
+        { "id": "burrito", "name": "Burrito", "desc": "Galette garnie, riz, viande et légumes", "price": 250, "image": "burrito.png" },
+        { "id": "tacos-gratine", "name": "Tacos gratiné", "desc": "Tacos nappé de fromage gratiné", "price": 200, "image": "tacos-gratine.png" },
+        { "id": "tacos-pane", "name": "Tacos pané", "desc": "Tacos croustillant, panure dorée", "price": 200, "image": "tacos-pane.png" }
+      ]
+    },
+    {
+      "id": "pizzas",
+      "name": "Pizzas",
+      "items": [
+        { "id": "pizza-margherita", "name": "Pizza Margherita", "desc": "Tomate, mozzarella, basilic", "price": 200, "image": "pizza-margherita.png" },
+        { "id": "pizza-poulet", "name": "Pizza poulet", "desc": "Poulet, mozzarella, sauce tomate", "price": 200, "image": "pizza-poulet.png" },
+        { "id": "pizza-viande", "name": "Pizza viande", "desc": "Viande, mozzarella, sauce tomate", "price": 200, "image": "pizza-viande.png" },
+        { "id": "pizza-pepperoni", "name": "Pizza pepperoni", "desc": "Pepperoni, mozzarella fondante", "price": 250, "image": "pizza-pepperoni.png" }
+      ]
+    },
+    {
+      "id": "shawarma",
+      "name": "Shawarma",
+      "items": [
+        { "id": "shawarma-poulet", "name": "Shawarma poulet", "desc": "Poulet mariné, crudités, sauce", "price": 100, "image": "shawarma-poulet.png" },
+        { "id": "shawarma-viande", "name": "Shawarma viande", "desc": "Viande marinée, crudités, sauce", "price": 130, "image": "shawarma-viande.png" }
+      ]
+    },
+    {
+      "id": "cafes",
+      "name": "Cafés",
+      "items": [
+        { "id": "cafe-expresso", "name": "Café expresso", "desc": "Espresso intense", "price": 50, "image": "cafe-expresso.png" },
+        { "id": "cafe-noss-noss", "name": "Café nous-nous", "desc": "Moitié café, moitié lait", "price": 60, "image": "cafe-noss-noss.png" },
+        { "id": "cafe-au-lait", "name": "Café au lait", "desc": "Café allongé au lait chaud", "price": 60, "image": "cafe-au-lait.png" },
+        { "id": "cappuccino", "name": "Cappuccino", "desc": "Espresso, lait et mousse onctueuse", "price": 80, "image": "cappuccino.png" }
+      ]
+    },
+    {
+      "id": "boissons",
+      "name": "Boissons",
+      "items": [
+        { "id": "eau", "name": "Eau", "desc": "Eau minérale fraîche", "price": 20, "image": "eau.png" },
+        { "id": "coca", "name": "Coca", "desc": "Canette de Coca bien fraîche", "price": 30, "image": "coca.png" },
+        { "id": "hawai", "name": "Hawai", "desc": "Canette Hawai Tropical", "price": 30, "image": "hawai.png" },
+        { "id": "sprite", "name": "Sprite", "desc": "Canette de Sprite bien fraîche", "price": 30, "image": "sprite.png" }
+      ]
+    },
+    {
+      "id": "jus",
+      "name": "Jus & Milkshakes",
+      "items": [
+        { "id": "jus-banane", "name": "Jus banane", "desc": "Jus de banane frais", "price": 100, "image": "jus-banane.png" },
+        { "id": "cocktail", "name": "Cocktail", "desc": "Mélange de fruits frais", "price": 150, "image": "cocktail.png" },
+        { "id": "jus-avocat", "name": "Jus avocat", "desc": "Avocat onctueux", "price": 100, "image": "jus-avocat.png" },
+        { "id": "jus-orange", "name": "Jus orange", "desc": "Orange pressée", "price": 100, "image": "jus-orange.png" },
+        { "id": "jus-mangue", "name": "Jus mangue", "desc": "Mangue fraîche", "price": 130, "image": "jus-mangue.png" },
+        { "id": "milkshake-fraise", "name": "Milkshake fraise", "desc": "Milkshake fraise onctueux", "price": 150, "image": "milkshake-fraise.png" },
+        { "id": "milkshake-chocolat", "name": "Milkshake chocolat", "desc": "Milkshake chocolat gourmand", "price": 150, "image": "milkshake-chocolat.png" },
+        { "id": "milkshake-lotus", "name": "Milkshake Lotus", "desc": "Milkshake biscuit Lotus", "price": 150, "image": "milkshake-lotus.png" },
+        { "id": "milkshake-cerelac", "name": "Milkshake Cérélac", "desc": "Milkshake crémeux Cérélac", "price": 150, "image": "milkshake-cerelac.png" },
+        { "id": "salade-fruits", "name": "Salade de fruits", "desc": "Fruits frais de saison", "price": 150, "image": "salade-fruits.png" }
+      ]
+    },
+    {
+      "id": "chicha",
+      "name": "Chicha",
+      "items": [
+        { "id": "chicha-love", "name": "Chicha Love", "desc": "Saveur fruitée Love", "price": 200, "image": "chicha-love.png" },
+        { "id": "chicha-menthe", "name": "Chicha menthe", "desc": "Menthe fraîche", "price": 150, "image": "chicha-menthe.png" },
+        { "id": "chicha-pomme", "name": "Chicha pomme", "desc": "Pomme douce", "price": 150, "image": "chicha-pomme.png" },
+        { "id": "chicha-mixte", "name": "Chicha mixte", "desc": "Mélange de saveurs", "price": 200, "image": "chicha-mixte.png" },
+        { "id": "chicha-maison7", "name": "Chicha Maison 7", "desc": "Création signature de la maison", "price": 300, "image": "chicha-maison7.png" }
+      ]
+    }
+  ]
+}
