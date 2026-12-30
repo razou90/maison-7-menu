@@ -3,36 +3,48 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="theme-color" content="#0b0b0b" />
+  <meta name="theme-color" content="#f8f1e4" />
   <title>Maison 7 · Menu TV</title>
   <link rel="icon" href="assets/logo/maison-7.jpg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="css/tv.css?v=1" />
+  <link rel="stylesheet" href="css/tv-clair.css?v=1" />
 </head>
 <body>
   <div class="stage" id="stage">
-    <header class="top">
-      <img class="logo" src="assets/logo/maison-7.jpg" alt="Logo Maison 7" />
-      <div class="brand">
-        <div class="brand-name">Maison 7</div>
-        <div class="brand-sub">Restaurant &amp; Café</div>
+    <div class="left">
+      <header class="top">
+        <img class="logo" src="assets/logo/maison-7.jpg" alt="Logo Maison 7" />
+        <div class="brand">
+          <div class="brand-name">Maison 7</div>
+          <div class="brand-sub">Restaurant &amp; Café</div>
+        </div>
+        <div class="dots" id="dots"></div>
+      </header>
+      <main class="slides" id="slides"></main>
+      <footer class="bottom">
+        <div class="order">Commande WhatsApp <strong>43 24 30 15</strong></div>
+        <div class="note">Prix en MRU · Menu développé par <span>SIDEX</span></div>
+      </footer>
+    </div>
+
+    <div class="showcase" id="showcase">
+      <div class="shade"></div>
+      <div class="caption">
+        <div class="cap-name" id="capName"></div>
+        <div class="cap-row">
+          <div class="cap-desc" id="capDesc"></div>
+          <div class="cap-price" id="capPrice"></div>
+        </div>
       </div>
-      <div class="dots" id="dots"></div>
-    </header>
-
-    <main class="slides" id="slides"></main>
-
-    <footer class="bottom">
-      <div class="order">Commande WhatsApp <strong>43 24 30 15</strong></div>
-      <div class="note">Prix en MRU · Photos d’illustration · Menu développé par <span>SIDEX</span></div>
-    </footer>
+      <div class="credit">Photo d’illustration</div>
+    </div>
 
     <div class="progress"><div class="bar" id="bar"></div></div>
     <button class="fs" id="fs" type="button">Plein écran</button>
   </div>
 
-  <script src="js/tv.js?v=1"></script>
+  <script src="js/tv-clair.js?v=1"></script>
 </body>
 </html>
